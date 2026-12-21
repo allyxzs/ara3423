@@ -1,0 +1,10 @@
+name: ara3423
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Beans & Peas Soil Mixer — mixes soil for bean rows by volume: compost, drainage material, base soil and cost (ARA 3423, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3423:
+    main: src/main.cr
